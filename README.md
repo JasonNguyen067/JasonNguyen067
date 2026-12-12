@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">Hey, I'm Jason 👋</h1>
 
-<!--
-**JasonNguyen067/JasonNguyen067** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&center=true&vCenter=true&width=600&lines=Software+Engineer;Distributed+Systems+%26+Infrastructure;Learning+Applied+AI+Engineering" />
+</p>
 
-Here are some ideas to get you started:
+## 🚀 What I'm doing
+- 🧑‍💻 **SWE Lead** @ UVSA
+- 📚 **Learning Assistant** for ICS 46 (Data Structures)
+- 🗓️ **Software Developer** @ AntAlmanac Planner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Interests
+Distributed systems · Software infrastructure · Platform engineering
+
+## 🌱 Currently learning
+Applied AI engineering and distributed systems
+
+## 📊 GitHub stats
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+</p>
+
+## 🏀 Outside of code
+You can find me playing basketball, weightlifting, or hiking.
+
+- 🏀 **NBA:** Portland Trail Blazers
+- 🥊 **Fighters:** Dmitry Bivol, Ilia Topuria
+- 🏈 **College football:** Michigan Wolverines, Texas Longhorns
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet" />
