@@ -17,8 +17,8 @@ Applied AI engineering and distributed systems
 
 ## 📊 GitHub stats
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=JasonNguyen067&show_icons=true&theme=tokyonight" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JasonNguyen067&layout=compact&theme=tokyonight" />
 </p>
 
 ## 🏀 Outside of code
